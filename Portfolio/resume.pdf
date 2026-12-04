@@ -1,0 +1,84 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 1658 >>
+stream
+BT
+/F1 16 Tf
+1 0 0 1 54 740 Tm
+(ADITYA KARNA) Tj
+/F1 10 Tf
+1 0 0 1 54 716 Tm
+(Roll No: 2601630017 | Sohna / Gurugram, Haryana, India) Tj
+/F1 10 Tf
+1 0 0 1 54 698 Tm
+(GitHub: https://github.com/aditya-robotics | LinkedIn: https://www.linkedin.com/in/aditya-karna) Tj
+/F1 12 Tf
+1 0 0 1 54 662 Tm
+(EDUCATION) Tj
+/F1 10 Tf
+1 0 0 1 54 642 Tm
+(B.Tech in Computer Science and Engineering \(AI & Robotics\)) Tj
+/F1 10 Tf
+1 0 0 1 54 624 Tm
+(K.R. Mangalam University | Batch: 2026 - 2030 \(Semester 1\)) Tj
+/F1 12 Tf
+1 0 0 1 54 588 Tm
+(TECHNICAL SKILLS) Tj
+/F1 10 Tf
+1 0 0 1 54 568 Tm
+(Languages & Scripting: Python, C, C++, Bash Shell Scripting, HTML5, CSS3) Tj
+/F1 10 Tf
+1 0 0 1 54 550 Tm
+(Tools & Platforms: Linux \(Ubuntu / WSL2\), Git & GitHub, REST APIs \(curl, jq\), VS Code, Arduino IDE) Tj
+/F1 10 Tf
+1 0 0 1 54 532 Tm
+(Hardware & Robotics: Microcontrollers, Servo Drivers, 3D Modeling / CAD) Tj
+/F1 12 Tf
+1 0 0 1 54 496 Tm
+(PROJECTS) Tj
+/F1 10 Tf
+1 0 0 1 54 476 Tm
+(DeveloperPortfolio - Capstone Repository & GitHub Pages Portfolio) Tj
+/F1 10 Tf
+1 0 0 1 54 458 Tm
+(GitHub Link: https://github.com/aditya-robotics/DeveloperPortfolio) Tj
+/F1 10 Tf
+1 0 0 1 54 440 Tm
+(- Documented workstation hardware specs and binary conversions \(75 to binary, 110101 to decimal\).) Tj
+/F1 10 Tf
+1 0 0 1 54 422 Tm
+(- Built executable Bash scripts \(sysinfo.sh and backup.sh\) for system reporting and automated backups.) Tj
+/F1 10 Tf
+1 0 0 1 54 404 Tm
+(- Queried and parsed GitHub and JSONPlaceholder REST API endpoints using curl and jq.) Tj
+/F1 10 Tf
+1 0 0 1 54 386 Tm
+(- Created a technical resume, semester learning roadmap, and live GitHub Pages portfolio website.) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000001951 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+2021
+%%EOF
