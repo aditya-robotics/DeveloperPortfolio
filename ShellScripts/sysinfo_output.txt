@@ -1,0 +1,12 @@
+==========================================
+System Information Report | Name: Aditya Karna | Roll No: 2601630017 | Date: Fri Dec  4 19:01:26 UTC 2026
+==========================================
+CPU Model: AMD Ryzen 9 8940HX with Radeon Graphics | Cores: 32
+Memory: Used 639Mi / Total 11Gi
+Top 3 Processes by CPU:
+    PID COMMAND         %CPU
+     87 systemd-udevd    0.0
+      1 systemd          0.0
+    372 bash             0.0
+==========================================
+Report generated successfully.
