@@ -1,0 +1,58 @@
+=== SYSTEM & KERNEL INFO ===
+Linux LAPTOP-EF852U5L 6.18.58.1-microsoft-standard-WSL2 #1 SMP PREEMPT_DYNAMIC Tue Oct 27 00:24:11 UTC 2026 x86_64 GNU/Linux
+
+=== OS RELEASE ===
+PRETTY_NAME="Ubuntu 26.04.1 LTS"
+NAME="Ubuntu"
+VERSION_ID="26.04"
+VERSION="26.04.1 LTS (Resolute Raccoon)"
+VERSION_CODENAME=resolute
+ID=ubuntu
+ID_LIKE=debian
+HOME_URL="https://www.ubuntu.com/"
+SUPPORT_URL="https://help.ubuntu.com/"
+BUG_REPORT_URL="https://bugs.launchpad.net/ubuntu/"
+PRIVACY_POLICY_URL="https://www.ubuntu.com/legal/terms-and-policies/privacy-policy"
+UBUNTU_CODENAME=resolute
+LOGO=ubuntu-logo
+
+=== CPU & MEMORY ===
+CPU(s):                                  32
+Model name:                              AMD Ryzen 9 8940HX with Radeon Graphics
+NUMA node0 CPU(s):                       0-31
+               total        used        free      shared  buff/cache   available
+Mem:            11Gi       664Mi        10Gi       4.2Mi       172Mi        10Gi
+Swap:          3.0Gi          0B       3.0Gi
+
+=== DISK USAGE ===
+Filesystem      Size  Used Avail Use% Mounted on
+none            5.7G     0  5.7G   0% /usr/lib/modules/6.18.58.1-microsoft-standard-WSL2
+/dev/sdb         97M   97M     0 100% /usr/src/linux-headers-6.18.58.1-microsoft-standard-WSL2
+none            5.7G  4.0K  5.7G   1% /mnt/wsl
+drivers         200G  135G   65G  68% /usr/lib/wsl/drivers
+/dev/sdd       1007G  1.6G  955G   1% /
+none            5.7G   32K  5.7G   1% /mnt/wslg
+none            5.7G     0  5.7G   0% /usr/lib/wsl/lib
+rootfs          5.7G  3.4M  5.7G   1% /init
+none            5.7G  620K  5.7G   1% /run
+none            5.7G     0  5.7G   0% /run/lock
+none            5.7G     0  5.7G   0% /run/shm
+none            5.7G  104K  5.7G   1% /mnt/wslg/versions.txt
+none            5.7G  104K  5.7G   1% /mnt/wslg/doc
+C:\             200G  135G   65G  68% /mnt/c
+D:\             725G   92G  634G  13% /mnt/d
+none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+tmpfs           5.7G     0  5.7G   0% /tmp
+none            1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+none            1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+tmpfs           1.2G   12K  1.2G   1% /run/user/1000
+
+=== NETWORK & PROCESSES ===
+lo               UNKNOWN        127.0.0.1/8 10.255.255.254/32 ::1/128 
+eth0             UP             172.19.250.162/20 fe80::215:5dff:fe45:c67f/64 
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root         325  0.1  0.2 123460 32628 ?        Ssl  19:44   0:00 /usr/bin/python3 /usr/share/unattended-upgrades/unattended-upgrade-shutdown --wait-for-signal
+root         194  0.2  0.2  44096 29728 ?        Ss   19:44   0:00 /usr/bin/python3 /usr/bin/networkd-dispatcher --run-startup-triggers
+root          48  0.1  0.1  42452 18600 ?        S<s  19:44   0:00 /usr/lib/systemd/systemd-journald
+root           1  0.6  0.1  24340 15496 ?        Ss   19:44   0:00 /sbin/init
+systemd+      68  0.0  0.1  22416 14472 ?        Ss   19:44   0:00 /usr/lib/systemd/systemd-resolved
